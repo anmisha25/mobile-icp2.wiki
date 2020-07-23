@@ -5,5 +5,6 @@ Here we have developed two different types of items that can be delivered or ord
 ![](https://github.com/anmisha25/mobile-icp2/blob/master/2020-07-23%20(1).png)
 ![](https://github.com/anmisha25/mobile-icp2/blob/master/2020-07-23%20(1).png)
 ![](https://github.com/anmisha25/mobile-icp2/blob/master/Screenshot%20(203).png)
+![](https://github.com/anmisha25/mobile-icp2/blob/master/Screenshot%20(206).png)
 
 
