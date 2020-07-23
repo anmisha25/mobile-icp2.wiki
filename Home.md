@@ -1,2 +1,6 @@
 This application is about pizza delivery application and the home page is as follows
 ![](https://github.com/anmisha25/mobile-icp2/blob/master/2020-07-23.png)
+here we have developed two different types of items that can be delivered or ordered that are coffee orders and pizza orders
+![](https://github.com/anmisha25/mobile-icp2/blob/master/2020-07-23%20(1).png)
+
+
